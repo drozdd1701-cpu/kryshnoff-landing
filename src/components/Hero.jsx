@@ -58,12 +58,20 @@ export default function Hero() {
           </div>
         </div>
         
-        {/* Placeholder for Hero Image - simulating a clean architectural roof element */}
-        <div className="relative hidden lg:block h-[600px] w-full bg-slate-200 rounded-2xl overflow-hidden shadow-2xl skew-y-3 transform-origin-top-left border-8 border-white">
-           <div className="absolute inset-0 bg-gradient-to-tr from-gray-900/40 to-transparent mix-blend-multiply"></div>
-           <div className="absolute inset-0 flex items-center justify-center p-8">
-              <img src="https://images.unsplash.com/photo-1632759145355-1e4e41b4cfa1?q=80&w=2670&auto=format&fit=crop" alt="Качественная кровля" className="w-full h-full object-cover grayscale opacity-80 mix-blend-overlay" />
-           </div>
+        {/* Placeholder for Hero Video - placed on the right */}
+        <div className="relative hidden lg:block h-[600px] w-full bg-slate-200 rounded-2xl overflow-hidden shadow-2xl skew-y-3 origin-top-left border-8 border-white">
+           <div className="absolute inset-0 bg-gradient-to-tr from-gray-900/40 to-transparent mix-blend-multiply z-10"></div>
+           <video
+             autoPlay
+             loop
+             muted
+             playsInline
+             className="w-full h-full object-cover"
+           >
+             {/* Замените ссылку ниже на путь к вашему видео, если хотите использовать свой файл */}
+             <source src="https://cdn.coverr.co/videos/coverr-building-a-roof-2936/1080p.mp4" type="video/mp4" />
+             Ваш браузер не поддерживает видео.
+           </video>
         </div>
       </div>
     </header>
